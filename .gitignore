@@ -1,7 +1,37 @@
+# Gradle
 .gradle/
 build/
 **/build/
+.kotlin/
+
+# Local configuration
 local.properties
+
+# IDE
 .idea/
 *.iml
-.DS_Store.gradle/
+misc.xml
+deploymentTargetDropDown.xml
+render.experimental.xml
+
+# Android build files
+captures/
+.externalNativeBuild/
+.cxx/
+*.aab
+*.apk
+output-metadata.json
+
+# Logs and OS files
+*.log
+.DS_Store
+
+# Keystores
+*.jks
+*.keystore
+
+# Google Services
+google-services.json
+
+# Android profiling
+*.hprof
